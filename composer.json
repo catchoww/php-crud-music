@@ -1,0 +1,18 @@
+{
+    "name": "gros0067/php-crud-music",
+    "description": "Développement d'une application Web de consultation et modification de morceaux de musique",
+    "type": "project",
+    "license": "WTFPL",
+    "autoload": {
+        "psr-4": {
+            "Gros0067\\PhpCrudMusic\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Gross Nathan",
+            "email": "nathan.gross@etudiant.univ-reims.fr"
+        }
+    ],
+    "require": {}
+}
