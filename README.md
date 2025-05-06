@@ -26,10 +26,10 @@ Ce projet a pour but de consulter et modifier des musiques via une interface web
 
 ### Lancer le serveur
 
-Dans le terminal, placez-vous dans le dossier `public` du projet et exécutez :
+Dans le terminal, placez-vous dans la racine du projet et exécutez :
 
 ```bash
-  php -d display_errors -S localhost:8000 -t public/
+  composer run-script start:linux
 ```
 ## Styles de codage
 
@@ -42,3 +42,18 @@ Qui vérifie juste la présence ou non d'erreurs
 Qui montre ce qui serait a changer
 -     php vendor/bin/php-cs-fixer fix
 Qui modifie automatiquement.
+
+### Configuration de la BD
+1. **Créer le fichier `.mypdo.ini` à la racine du projet**
+
+   À la racine de votre projet, créez un fichier nommé `.mypdo.ini`. Ce fichier contiendra les informations nécessaires pour se connecter à la base de données.
+
+2. **Structure du fichier `.mypdo.ini`**
+
+   Le fichier doit suivre cette structure de base :
+
+   ```ini
+   [database]
+   dsn = "mysql:host=localhost;dbname=ma_base;charset=utf8mb4"
+   username = "root"
+   password = "motdepasse"

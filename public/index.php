@@ -3,8 +3,6 @@
 declare(strict_types=1);
 
 require_once '../vendor/autoload.php';
-require_once '../src/html/webPage.php'; // Assure-toi que le chemin vers WebPage est correct
-
 use Database\MyPdo;
 
 // Configuration de la connexion à la base de données
@@ -24,11 +22,13 @@ $stmt->execute();
 $page = new \Html\webPage('Liste des artistes');
 
 // Génération du contenu HTML
-$content = '';
+$content = '<ul>';
 while (($ligne = $stmt->fetch()) !== false) {
     $name = $page->escapestring($ligne['name'], ENT_QUOTES | ENT_HTML5);
-    $content .= "<p>$name</p>\n";
+    $content .= "<li>$name</li>";
 }
+
+$content .= '</ul>';
 
 // Ajout du contenu à la page
 $page->appendContent($content);

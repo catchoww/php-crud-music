@@ -1,7 +1,7 @@
 <?php
 
 
-namespace html;
+namespace Html;
 
 class webPage
 {
@@ -67,8 +67,8 @@ class webPage
     public function toHTML(): string
     {
         return <<<HTML
-<!DOCTYPE html>
-<html lang="fr">
+<!DOCTYPE Html>
+<Html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -78,7 +78,7 @@ class webPage
 <body>
   {$this->body}
 </body>
-</html>
+</Html>
 HTML;
     }
 

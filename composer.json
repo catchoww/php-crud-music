@@ -19,5 +19,12 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.75"
+    },
+    "scripts": {
+        "start": "@start:linux",
+        "start:linux": "bin/run-server.sh",
+        "start:windows": "bin/run-server.bat -d max_execution_time=0",
+        "test:cs": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+        "fix:cs": "vendor/bin/php-cs-fixer fix"
     }
 }
