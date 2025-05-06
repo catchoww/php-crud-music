@@ -30,15 +30,4 @@ Dans le terminal, placez-vous dans le dossier `public` du projet et exécutez :
 
 ```bash
 php -d display_errors -S localhost:8000 -t public/
-```
-## Styles de codage 
 
-### PHP CS Fixer
-
-Plusieurs commandes sont disponibles pour vérifier la correction des fichiers:
--     php vendor/bin/php-cs-fixer fix --dry-run 
-Qui vérifie juste la présence ou non d'erreurs
--     php vendor/bin/php-cs-fixer fix --dry-run --diff
-Qui montre ce qui serait a changer
--     php vendor/bin/php-cs-fixer fix
-Qui modifie automatiquement.
