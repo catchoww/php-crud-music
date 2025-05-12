@@ -3,10 +3,8 @@
 declare(strict_types=1);
 
 require_once '../vendor/autoload.php';
-use Database\MyPdo;
 
-// Configuration de la connexion à la base de données
-MyPDO::setConfiguration('mysql:host=mysql;dbname=cutron01_music;charset=utf8', 'web', 'web');
+use Database\MyPdo;
 
 // Préparation et exécution de la requête SQL
 $stmt = MyPDO::getInstance()->prepare(
@@ -25,7 +23,7 @@ $page = new \Html\webPage('Liste des artistes');
 $content = '<ul>';
 while (($ligne = $stmt->fetch()) !== false) {
     $name = $page->escapestring($ligne['name'], ENT_QUOTES | ENT_HTML5);
-    $content .= "<li>$name</li>";
+    $content .= "<li ><a href='artiste.php?artistId={$ligne['id']}' </a>$name</li>";
 }
 
 $content .= '</ul>';
