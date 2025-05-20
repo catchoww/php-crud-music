@@ -55,6 +55,5 @@ return array(
     'Codeception\\Extension\\' => array($vendorDir . '/codeception/codeception/ext'),
     'Codeception\\' => array($vendorDir . '/codeception/codeception/src/Codeception', $vendorDir . '/codeception/stub/src'),
     'Clue\\React\\NDJson\\' => array($vendorDir . '/clue/ndjson-react/src'),
-    'Behat\\Gherkin\\' => array($vendorDir . '/behat/gherkin/src'),
     '' => array($baseDir . '/src'),
 );

@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8
+class ComposerStaticInit0fa71c2b9b3b29551751d000c9988c38
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -97,10 +97,6 @@ class ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8
             'Codeception\\Extension\\' => 22,
             'Codeception\\' => 12,
             'Clue\\React\\NDJson\\' => 18,
-        ),
-        'B' => 
-        array (
-            'Behat\\Gherkin\\' => 14,
         ),
     );
 
@@ -303,14 +299,20 @@ class ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8
         array (
             0 => __DIR__ . '/..' . '/clue/ndjson-react/src',
         ),
-        'Behat\\Gherkin\\' => 
-        array (
-            0 => __DIR__ . '/..' . '/behat/gherkin/src',
-        ),
     );
 
     public static $fallbackDirsPsr4 = array (
         0 => __DIR__ . '/../..' . '/src',
+    );
+
+    public static $prefixesPsr0 = array (
+        'B' => 
+        array (
+            'Behat\\Gherkin' => 
+            array (
+                0 => __DIR__ . '/..' . '/behat/gherkin/src',
+            ),
+        ),
     );
 
     public static $classMap = array (
@@ -977,10 +979,11 @@ class ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8::$prefixDirsPsr4;
-            $loader->fallbackDirsPsr4 = ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8::$fallbackDirsPsr4;
-            $loader->classMap = ComposerStaticInit01cb06de4f3de8980a273e5140abfbe8::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit0fa71c2b9b3b29551751d000c9988c38::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit0fa71c2b9b3b29551751d000c9988c38::$prefixDirsPsr4;
+            $loader->fallbackDirsPsr4 = ComposerStaticInit0fa71c2b9b3b29551751d000c9988c38::$fallbackDirsPsr4;
+            $loader->prefixesPsr0 = ComposerStaticInit0fa71c2b9b3b29551751d000c9988c38::$prefixesPsr0;
+            $loader->classMap = ComposerStaticInit0fa71c2b9b3b29551751d000c9988c38::$classMap;
 
         }, null, ClassLoader::class);
     }

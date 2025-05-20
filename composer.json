@@ -1,34 +1,46 @@
 {
-    "name": "gros0067/php-crud-music",
-    "description": "Développement d'une application Web de consultation et modification de morceaux de musique",
-    "type": "project",
-    "license": "WTFPL",
-    "autoload": {
-        "psr-4": {
-            "": "src/"
-        }
+  "name": "gros0067/php-crud-music",
+  "description": "Développement d'une application Web de consultation et modification de morceaux de musique",
+  "type": "project",
+  "license": "WTFPL",
+  "autoload": {
+    "psr-4": {
+      "": "src/"
     },
-    "authors": [
-        {
-            "name": "Gross Nathan",
-            "email": "nathan.gross@etudiant.univ-reims.fr"
-        }
-    ],
-    "require": {
-      "ext-pdo": "*"
-    },
-    "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3.75",
-        "codeception/codeception": "^4.1",
-        "codeception/module-phpbrowser": "^1",
-        "codeception/module-asserts": "^1",
-        "codeception/module-db": "^1"
-    },
-    "scripts": {
-        "start": "@start:linux",
-        "start:linux": "bin/run-server.sh",
-        "start:windows": "bin/run-server.bat -d max_execution_time=0",
-        "test:cs": "vendor/bin/php-cs-fixer fix --dry-run --diff",
-        "fix:cs": "vendor/bin/php-cs-fixer fix"
+    "autoload-dev": {
+      "psr-4": {
+        "Tests\\": "tests/"
+      }
     }
+  },
+  "authors": [
+    {
+      "name": "Gross Nathan",
+      "email": "nathan.gross@etudiant.univ-reims.fr"
+    }
+  ],
+  "require": {
+    "ext-pdo": "*",
+    "behat/gherkin": "~4.12.0"
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.75",
+    "codeception/codeception": "^4.1",
+    "codeception/module-phpbrowser": "^1",
+    "codeception/module-asserts": "^1",
+    "codeception/module-db": "^1"
+  },
+  "scripts": {
+    "start": "@start:linux",
+    "test": [
+      "@test:cs",
+      "@Test:codecept"
+    ],
+    "start:linux": "bin/run-server.sh",
+    "start:windows": "bin/run-server.bat -d max_execution_time=0",
+    "test:cs": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+    "fix:cs": "vendor/bin/php-cs-fixer fix",
+    "test:crud": "php vendor/bin/codecept run Crud",
+    "Test:codecept": "codecept run"
+  }
 }

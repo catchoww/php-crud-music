@@ -3,3 +3,5 @@
 .pptx
 /vendor/
 .cache
+tests/musiclite.sqlite
+tests/musiclite.sqlite_snapshot

@@ -1,6 +1,5 @@
 <?php
 
-
 namespace Html;
 
 class webPage
