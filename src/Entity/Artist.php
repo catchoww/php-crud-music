@@ -26,6 +26,10 @@ class Artist
     }
 
 
+    public function findById(int $id)
+    {
+
+    }
 
 
 }

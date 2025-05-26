@@ -54,6 +54,6 @@ Qui modifie automatiquement.
 
    ```ini
    [database]
-   dsn = "mysql:host=localhost;dbname=ma_base;charset=utf8mb4"
-   username = "root"
-   password = "motdepasse"
+   dsn = "mysql:host=mysql;dbname=cutron01_music;charset=utf8mb4"
+   username = "web"
+   password = "web"
