@@ -6,6 +6,8 @@ require_once '../vendor/autoload.php';
 
 use Database\MyPdo;
 
+
+
 if (!isset($_GET['artistId']) || !ctype_digit($_GET['artistId'])) {
     header('Location: index.php', true, 302);
     exit();
@@ -61,6 +63,6 @@ if ($albums) {
 } else {
     $content .= "<p>Aucun album trouvé pour $artistName.</p>";
 }
-
+$page->appendCssUrl("../src/css/style.css");
 $page->appendContent($content);
 echo $page->toHTML();
