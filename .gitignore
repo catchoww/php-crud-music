@@ -4,4 +4,5 @@
 /vendor/
 .cache
 tests/musiclite.sqlite
+.mypdo.ini
 tests/musiclite.sqlite_snapshot
