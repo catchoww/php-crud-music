@@ -23,6 +23,10 @@ Ce projet a pour but de consulter et modifier des musiques via une interface web
 - PHP (version 7.4 ou supérieure recommandée)
 - Serveur web local (ex : `php -S`)
 - Navigateur web
+- Lancer cette commande :
+```bash
+  composer install
+```
 
 ### Lancer le serveur
 
